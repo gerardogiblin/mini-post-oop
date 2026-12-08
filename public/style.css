@@ -1,0 +1,25 @@
+        body {
+            background: #f8f9fa;
+            color: #212529;
+        }
+
+        .product-card {
+            border: 1px solid #e9ecef;
+            transition: 0.2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+
+        .cart-panel {
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .product-price {
+            font-weight: 600;
+        }
